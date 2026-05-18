@@ -1,0 +1,37 @@
+import {
+  BarChart3,
+  Bot,
+  CalendarClock,
+  Flame,
+  Layers3,
+  Megaphone,
+  MessageSquareText,
+  NotebookPen,
+  Radar,
+  Search,
+  Send,
+  ShieldCheck,
+  Sparkles,
+  TrendingUp,
+  Workflow,
+  type LucideIcon,
+} from 'lucide-react'
+import type { IconKey } from '../data/consoleData'
+
+export const iconMap: Record<IconKey, LucideIcon> = {
+  radar: Radar,
+  calendar: CalendarClock,
+  workflow: Workflow,
+  messages: MessageSquareText,
+  layers: Layers3,
+  sparkles: Sparkles,
+  trending: TrendingUp,
+  send: Send,
+  shield: ShieldCheck,
+  bot: Bot,
+  chart: BarChart3,
+  megaphone: Megaphone,
+  pen: NotebookPen,
+  flame: Flame,
+  search: Search,
+}
